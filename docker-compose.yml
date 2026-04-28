@@ -1,0 +1,11 @@
+services:
+  agent:
+    build:
+      context: .
+      args:
+        NPM_TOKEN: ${NPM_TOKEN}
+        AGENT_SDK_PROJECT_ID: ${AGENT_SDK_PROJECT_ID}
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env.local

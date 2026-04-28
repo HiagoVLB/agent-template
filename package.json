@@ -1,0 +1,17 @@
+{
+    "name": "my-faq-agent",
+    "version": "1.0.0",
+    "scripts": {
+        "start": "kill -9 $(lsof -t -i:3000) 2>/dev/null || true && ts-node src/agent.ts",
+        "build": "tsc"
+    },
+    "dependencies": {
+        "@agents-ai/agent-sdk": "^0.1.0",
+        "@google/generative-ai": "^0.24.1",
+        "dotenv": "^16.4.5"
+    },
+    "devDependencies": {
+        "ts-node": "^10.9.2",
+        "typescript": "^5.4.5"
+    }
+}
